@@ -1,0 +1,5 @@
+version=1
+[addresses]
+http://lot-m1-2.leiyanhui.com/device/ump
+[addresses_dev]
+http://lot-jia.leiyanhui.com:19310/device/ump
