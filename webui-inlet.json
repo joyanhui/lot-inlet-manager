@@ -10,39 +10,39 @@
   },
   "urls_dev": {
     "a": {
-      "url": "https://192.168.1.101:19000/web-ui"
+      "url": "https://lot-jia.leiyanhui.com:19000/web-ui"
     }
   },
-  "update_urls": {
+  "update_check_urls": {
     "a": {
-      "url": "https://lot-frontend-a.leiyanhui.com/web-ui/download"
+      "url": "https://lot-frontend-a.leiyanhui.com/web-ui/download/webui-manifest.json"
     },
     "b": {
-      "url": "https://lot-frontend-b.leiyanhui.com/web-ui/download"
+      "url": "https://lot-frontend-b.leiyanhui.com/web-ui/download/webui-manifest.json"
     }
   },
-  "update_urls_dev": {
+  "update_check_urls_dev": {
     "a": {
-      "url": "http://192.168.1.101:19000/web-ui/download"
+      "url": "http://lot-jia.leiyanhui.com:19000/web-ui/download/webui-manifest.json"
     }
   },
-  "inlets": {
+  "inlet_urls": {
     "a": {
-      "url": "http://lot-inlet-a.leiyanhui.com/webui-inlet.json"
+      "url": "https://lot-inlet-a.leiyanhui.com/webui-inlet.json"
     },
     "b": {
-      "url": "http://lot-inlet-b.leiyanhui.com/webui-inlet.json"
+      "url": "https://lot-inlet-b.leiyanhui.com/webui-inlet.json"
     },
     "c": {
-      "url": "http://lot-inlet-sim-and-txtfile.oss-cn-hangzhou.aliyuncs.com/webui-inlet.json"
+      "url": "https://lot-inlet-sim-and-txtfile.oss-cn-hangzhou.aliyuncs.com/webui-inlet.json"
     },
     "d": {
-      "url": "http://lot-inlet-sim-and-txtfile-1300834997.cos.ap-guangzhou.myqcloud.com/webui-inlet.json"
+      "url": "https://lot-inlet-sim-and-txtfile-1300834997.cos.ap-guangzhou.myqcloud.com/webui-inlet.json"
     }
   },
-  "inlet_dev": {
+  "inlet_urls_dev": {
     "a": {
-      "url": "http://192.168.1.101:19999/webui-inlet.json"
+      "url": "http://lot-jia.leiyanhui.com:19999/webui-inlet.json"
     }
   }
 }
